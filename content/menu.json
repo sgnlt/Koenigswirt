@@ -224,14 +224,14 @@
        "Frischer Lachs | Avocado | Gurke | Gemischter Blattsalat | Fischrogen | Sauce (D, F, C)"
       ],
       [
-       "7,90 €"
+       "11,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 790
+       "priceCents": 1150
       }
      ]
     },
@@ -243,14 +243,14 @@
        "Garnele | Avocado | Gurke | Gemischter Blattsalat | Fischrogen | Sauce (B, F, C)"
       ],
       [
-       "8,50 €"
+       "11,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 850
+       "priceCents": 1150
       }
      ]
     },
@@ -300,14 +300,14 @@
        "Gedämpfte Sojabohnen in der Schote | Meersalz (F)"
       ],
       [
-       "4,90 €"
+       "5,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 490
+       "priceCents": 550
       }
      ]
     }
@@ -455,8 +455,8 @@
      ]
     },
     {
-     "id": "h2-allgaeuer-kalbschnitzel-tonkatsu-style-kaese",
-     "name": "H2. ALLGÄUER KALBSCHNITZEL | TONKATSU-STYLE | KÄSE",
+     "id": "h2-allgaeuer-kaese-kalbsschnitzel-dunkel-bier-sauce",
+     "name": "H2. ALLGÄUER KÄSE-KALBSSCHNITZEL | DUNKEL-BIER-SAUCE",
      "lines": [
       [
        "Von Kalb, überbacken mit Käse, Tonkatsu-Sauce, japanischer Kartoffelsalat (A, C, F, M)"
@@ -474,8 +474,27 @@
      ]
     },
     {
-     "id": "h3-schweinebraten-dunkel-bier-sauce",
-     "name": "H3. SCHWEINEBRATEN | DUNKEL-BIER-SAUCE",
+     "id": "h3-kalbsschnitzel-jaegersauce",
+     "name": "H3. KALBSSCHNITZEL | JÄGERSAUCE",
+     "lines": [
+      [
+       "Von Kalb, Jägersauce klassisch, Pommes Frites (A, C, F, M)"
+      ],
+      [
+       "20,90 €"
+      ]
+     ],
+     "variants": [
+      {
+       "id": "standard",
+       "label": null,
+       "priceCents": 2090
+      }
+     ]
+    },
+    {
+     "id": "h4-schweinebraten-tonkatsu-dressing",
+     "name": "H4. SCHWEINEBRATEN | TONKATSU DRESSING",
      "lines": [
       [
        "Schweine Krustenbraten, dunkle Bier-Sauce, Sesam-Rotkraut, Klöße (S, L, F)"
@@ -493,8 +512,8 @@
      ]
     },
     {
-     "id": "h4-fraenkisches-schaeufele-dunkel-bier-sauce",
-     "name": "H4. FRÄNKISCHES SCHÄUFELE | DUNKEL-BIER-SAUCE",
+     "id": "h5-fraenkisches-schaeufele-tonkatsu-dressing",
+     "name": "H5. FRÄNKISCHES SCHÄUFELE | TONKATSU DRESSING",
      "lines": [
       [
        "Knuspriges Schulterstück vom Schwein, dunkle Bier-Sauce, Sesam-Rotkraut, Klöße (S, L, N)"
@@ -512,8 +531,8 @@
      ]
     },
     {
-     "id": "h5-entenbrust-rotkohlsalat-5-gewuerze-jus",
-     "name": "H5. ENTENBRUST | ROTKOHLSALAT | 5-GEWÜRZE-JUS",
+     "id": "h6-entenbrust-rotkohlsalat-5-gewuerze-jus",
+     "name": "H6. ENTENBRUST | ROTKOHLSALAT | 5-GEWÜRZE-JUS",
      "lines": [
       [
        "Knusprige Entenbrust, asiatischer Rotkohlsalat, aromatische Gewürzsauce, Klöße (S, L)"
@@ -531,8 +550,8 @@
      ]
     },
     {
-     "id": "h6-gegrillte-forelle-ponzu-butter",
-     "name": "H6. GEGRILLTE FORELLE | PONZU-BUTTER",
+     "id": "h7-gegrillte-forelle-ponzu-butter",
+     "name": "H7. GEGRILLTE FORELLE | PONZU-BUTTER",
      "lines": [
       [
        "Ganze Forelle, Ponzu-Butter, gedämpfter Pak Choi, Jasminreis (D, G, F, S)"
@@ -550,8 +569,8 @@
      ]
     },
     {
-     "id": "h7-gegrillter-lachs-miso-yuzu-glasur",
-     "name": "H7. GEGRILLTER LACHS | MISO-YUZU-GLASUR",
+     "id": "h8-gegrillter-lachs-miso-yuzu-glasur",
+     "name": "H8. GEGRILLTER LACHS | MISO-YUZU-GLASUR",
      "lines": [
       [
        "Lachsfilet, gedämpfter Pak Choi, Jasminreis (D, F, S)"
@@ -569,11 +588,11 @@
      ]
     },
     {
-     "id": "h8-bun-cha",
-     "name": "H8. BUN CHA",
+     "id": "h9-bun-cha",
+     "name": "H9. BUN CHA",
      "lines": [
       [
-       "Gegrillter Marinierter Schweinenacken, Reisnudeln, Limetten-Fischsauce-Dip, Salat und asiatische Kräuter (D, F, M, S)"
+       "Gegrillter Marinierter Schweinenacken, Reisnudeln, Limetten-Sojasauce-Dip, Salat und asiatische Kräuter (D, F, M, S)"
       ],
       [
        "18,90 €"
@@ -588,11 +607,11 @@
      ]
     },
     {
-     "id": "h9-bun-bo-nam-bo",
-     "name": "H9. BÚN BÒ NAM BỘ",
+     "id": "h10-bun-bo-nam-bo",
+     "name": "H10. BÚN BÒ NAM BỘ",
      "lines": [
       [
-       "Lauwarme Reisnudeln | zart gebratenem Rindfleisch | Salat, asiatischen Kräutern | gerösteten Erdnüssen | Röstzwiebeln | Limetten-Fischsauce-Dressing (A, C, F)"
+       "Lauwarme Reisnudeln | zart gebratenem Rindfleisch | Salat, asiatischen Kräutern | gerösteten Erdnüssen | Röstzwiebeln | Limetten-Sojasauce-Dip (A, C, F)"
       ],
       [
        "18,90 €"
@@ -607,30 +626,11 @@
      ]
     },
     {
-     "id": "h10-bun-nem",
-     "name": "H10. BUN NEM",
+     "id": "h11-bun-nem",
+     "name": "H11. BUN NEM",
      "lines": [
       [
-       "Frühlingsrollen, Reisnudeln, Limetten-Fischsauce-Dip, Salat und asiatische Kräuter (D, F, M, S)"
-      ],
-      [
-       "18,90 €"
-      ]
-     ],
-     "variants": [
-      {
-       "id": "standard",
-       "label": null,
-       "priceCents": 1890
-      }
-     ]
-    },
-    {
-     "id": "h11-pho-xao-bo",
-     "name": "H11. PHO XAO BO",
-     "lines": [
-      [
-       "Reisbandnudeln gebraten, Steakhüfte, asiatische Kräuter (C, F, S)"
+       "Frühlingsrollen, Reisnudeln, Limetten-Sojasauce-Dip, Salat und asiatische Kräuter (D, F, M, S)"
       ],
       [
        "18,90 €"
@@ -721,21 +721,21 @@
      ]
     },
     {
-     "id": "h16-kalbschnitzel-jaegersauce",
-     "name": "H16. KALBSCHNITZEL | JÄGERSAUCE",
+     "id": "h16-pho-xao-bo",
+     "name": "H16. PHO XAO BO",
      "lines": [
       [
-       "Von Kalb, Jägersauce klassisch, Pommes Frites (A, C, F, M)"
+       "Reisbandnudeln gebraten, zart gebratenem Rindfleisch, asiatische Kräuter (C, F, S)"
       ],
       [
-       "20,90 €"
+       "18,90 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 2090
+       "priceCents": 1890
       }
      ]
     }
@@ -789,8 +789,8 @@
    "title": "Vegetarisch",
    "items": [
     {
-     "id": "ve1-allgaeuer-kaesespaetzle",
-     "name": "VE1. Allgäuer Käsespätzle",
+     "id": "e1-allgaeuer-kaesespaetzle",
+     "name": "E1. Allgäuer Käsespätzle",
      "lines": [
       [
        "Mit zweierlei Zwiebel, verschiedene Käsesorten kleiner Blattsalat (A, C, F)"
@@ -808,8 +808,8 @@
      ]
     },
     {
-     "id": "ve2-knuspriges-tofu-schnitzel-tonkatsu-sauce",
-     "name": "VE2. KNUSPRIGES TOFU-SCHNITZEL | TONKATSU-SAUCE",
+     "id": "e2-knuspriges-tofu-schnitzel-tonkatsu-sauce",
+     "name": "E2. KNUSPRIGES TOFU-SCHNITZEL | TONKATSU-SAUCE",
      "lines": [
       [
        "Panko-Tofu-Schnitzel, Tonkatsu-Sauce, japanischer Kartoffelsalat (A, C, F, M)"
@@ -827,8 +827,8 @@
      ]
     },
     {
-     "id": "ve3-pilz-erdnuss-chili-sauce",
-     "name": "VE3. PILZ | ERDNUSS-CHILI-SAUCE",
+     "id": "e3-pilz-erdnuss-chili-sauce",
+     "name": "E3. PILZ | ERDNUSS-CHILI-SAUCE",
      "lines": [
       [
        "Pilze der Saison, Jasminreis, würzige Erdnuss-Chili-Sauce (E, F)"
@@ -846,8 +846,8 @@
      ]
     },
     {
-     "id": "ve4-geroesteter-blumenkohl-ingwer-miso-sauce",
-     "name": "VE4. GERÖSTETER BLUMENKOHL | INGWER-MISO-SAUCE",
+     "id": "e4-geroesteter-blumenkohl-ingwer-miso-sauce",
+     "name": "E4. GERÖSTETER BLUMENKOHL | INGWER-MISO-SAUCE",
      "lines": [
       [
        "Blumenkohl aus dem Ofen, Ingwer-Miso-Glasur, geröstete Cashewkerne, Jasminreis (F, H, A)"
@@ -865,8 +865,8 @@
      ]
     },
     {
-     "id": "ve5-bun-nem",
-     "name": "VE5. BUN NEM",
+     "id": "e5-bun-nem",
+     "name": "E5. BUN NEM",
      "lines": [
       [
        "vegetarische Frühlingsrollen, Reisnudeln, Limetten-Sojasauce-Dip, Salat und asiatische Kräuter (D, F, M, S)"
@@ -884,8 +884,8 @@
      ]
     },
     {
-     "id": "ve6-tofu-rotes-curry",
-     "name": "VE6. TOFU | ROTES-CURRY",
+     "id": "e6-tofu-rotes-curry",
+     "name": "E6. TOFU | ROTES-CURRY",
      "lines": [
       [
        "Gebackener Tofu, Red-Curry-Sauce, Saisongemüse, Jasminreis (A, C, F, M)"
@@ -903,8 +903,8 @@
      ]
     },
     {
-     "id": "ve7-udon-nudeln-knusprige-vegane-ente-spinat-sauce",
-     "name": "VE7. UDON NUDELN | KNUSPRIGE VEGANE ENTE | SPINAT-SAUCE",
+     "id": "e7-udon-nudeln-knusprige-vegane-ente-spinat-sauce",
+     "name": "E7. UDON NUDELN | KNUSPRIGE VEGANE ENTE | SPINAT-SAUCE",
      "lines": [
       [
        "Japanische Udon Nudeln, Hühnerfleisch, SPINAT-SAUCE, Lauchzwiebeln, Karotten (D, F, M, S)"
@@ -922,8 +922,8 @@
      ]
     },
     {
-     "id": "ve8-allgaeuer-kaesespaetzle-knusprige-vegane-ente-spinat-sauce",
-     "name": "VE8. Allgäuer Käsespätzle | KNUSPRIGE VEGANE ENTE | SPINAT-SAUCE",
+     "id": "e8-allgaeuer-kaesespaetzle-knusprige-vegane-ente-spinat-sauce",
+     "name": "E8. Allgäuer Käsespätzle | KNUSPRIGE VEGANE ENTE | SPINAT-SAUCE",
      "lines": [
       [
        "Käsespätzle | knusprige Hühnerfleisch gebacken, SPINAT-SAUCE | zweierlei Zwiebel (A, C, F, M)"
@@ -941,8 +941,8 @@
      ]
     },
     {
-     "id": "ve9-knusprige-vegane-ente",
-     "name": "VE9. KNUSPRIGE VEGANE ENTE",
+     "id": "e9-knusprige-vegane-ente",
+     "name": "E9. KNUSPRIGE VEGANE ENTE",
      "lines": [
       [
        "Pflanzliche Alternative, 100% tierfrei, Curry- oder BBQ-Sauce, Reis"
@@ -1498,14 +1498,14 @@
        "Lachs | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
       ],
       [
-       "8,90 €"
+       "9,20 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 890
+       "priceCents": 920
       }
      ]
     },
@@ -1612,14 +1612,14 @@
        "rettich | Avocado | Sesam | Gurke (F, N, S)"
       ],
       [
-       "8,20 €"
+       "8,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 820
+       "priceCents": 850
       }
      ]
     }
@@ -1637,44 +1637,6 @@
        "Lachs on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
       ],
       [
-       "14,50 €"
-      ]
-     ],
-     "variants": [
-      {
-       "id": "standard",
-       "label": null,
-       "priceCents": 1450
-      }
-     ]
-    },
-    {
-     "id": "i21-special-sake-aburi",
-     "name": "I21. SPECIAL SAKE ABURI",
-     "lines": [
-      [
-       "GeflämmteR Lachs on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
-      ],
-      [
-       "15,90 €"
-      ]
-     ],
-     "variants": [
-      {
-       "id": "standard",
-       "label": null,
-       "priceCents": 1590
-      }
-     ]
-    },
-    {
-     "id": "i22-volcano",
-     "name": "I22. VOLCANO",
-     "lines": [
-      [
-       "Thunfisch on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
-      ],
-      [
        "15,50 €"
       ]
      ],
@@ -1687,11 +1649,11 @@
      ]
     },
     {
-     "id": "i23-volcano-aburi",
-     "name": "I23. VOLCANO aburi",
+     "id": "i21-special-sake-aburi",
+     "name": "I21. SPECIAL SAKE ABURI",
      "lines": [
       [
-       "GeflämmteR Thunfisch on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
+       "GeflämmteR Lachs on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
       ],
       [
        "16,90 €"
@@ -1702,6 +1664,44 @@
        "id": "standard",
        "label": null,
        "priceCents": 1690
+      }
+     ]
+    },
+    {
+     "id": "i22-volcano",
+     "name": "I22. VOLCANO",
+     "lines": [
+      [
+       "Thunfisch on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
+      ],
+      [
+       "16,50 €"
+      ]
+     ],
+     "variants": [
+      {
+       "id": "standard",
+       "label": null,
+       "priceCents": 1650
+      }
+     ]
+    },
+    {
+     "id": "i23-volcano-aburi",
+     "name": "I23. VOLCANO aburi",
+     "lines": [
+      [
+       "GeflämmteR Thunfisch on top | Avocado | Mayo | Schnittlauch | Tobiko (D, C, F, N, S)"
+      ],
+      [
+       "17,50 €"
+      ]
+     ],
+     "variants": [
+      {
+       "id": "standard",
+       "label": null,
+       "priceCents": 1750
       }
      ]
     },
@@ -1751,14 +1751,14 @@
        "Meeresfrüchte-Mix | Surimi | Avocado | Mayo | Schnittlauch | Tobiko (B, D, C, F, N, S)"
       ],
       [
-       "15,50 €"
+       "16,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 1550
+       "priceCents": 1650
       }
      ]
     }
@@ -1814,14 +1814,14 @@
        "Krabbe Imitat | Avocado | Mayo | Spezial Sauce (B, C, F, A, S)"
       ],
       [
-       "8,40 €"
+       "8,70 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 840
+       "priceCents": 870
       }
      ]
     },
@@ -1833,14 +1833,14 @@
        "Omelette | Avocado | Spezial Sauce (C, A, S)"
       ],
       [
-       "8,20 €"
+       "8,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 820
+       "priceCents": 850
       }
      ]
     },
@@ -1852,14 +1852,14 @@
        "Kürbis | Avocado | Spezial Sauce (F, A, S)"
       ],
       [
-       "8,40 €"
+       "8,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 840
+       "priceCents": 850
       }
      ]
     },
@@ -1909,14 +1909,14 @@
        "Knusprige Hühnerbrust | Avocado | Mayo | Spezial Sauce (A, C, F, S)"
       ],
       [
-       "8,90 €"
+       "9,00 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 890
+       "priceCents": 900
       }
      ]
     }
@@ -1953,14 +1953,14 @@
        "Rettich | Avocado | Sesam | Gurke | Mango-Soße | Spezialsoße (F, N, S)"
       ],
       [
-       "6,90 €"
+       "10,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 690
+       "priceCents": 1050
       }
      ]
     }
@@ -1978,14 +1978,14 @@
        "Lachs | Sushi Reis | Mayo | Salat Mix | Spezial Sauce (D, C, F, S)"
       ],
       [
-       "15,50 €"
+       "16,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 1550
+       "priceCents": 1650
       }
      ]
     },
@@ -2079,14 +2079,14 @@
        "8 Nigiri (lachs, thunfisch, garnele & dorade) | 8 St. Inside Out | 8 St. Inside Out Special | 12 St. Crunchy (A, B, C, D, F, N, S)"
       ],
       [
-       "49,90 €"
+       "61,50 €"
       ]
      ],
      "variants": [
       {
        "id": "standard",
        "label": null,
-       "priceCents": 4990
+       "priceCents": 6150
       }
      ]
     }
